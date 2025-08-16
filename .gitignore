@@ -33,6 +33,10 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# npm files
+package-lock.json
+package.json
+
 # vercel
 .vercel
 
